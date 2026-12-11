@@ -126,6 +126,7 @@ For a list of free hacking books available for download, go [here](https://githu
   * [retdec](https://github.com/avast-tl/retdec)
   * [snowman](https://github.com/yegord/snowman)
   * [Hex-Rays](https://www.hex-rays.com/products/decompiler/)
+  * [XRef](https://github.com/alex09x/xref) - command-line pseudo-C, cross-references and call graphs for ELF, Mach-O and PE binaries, also stripped ones.
 
 * Python
   * [uncompyle6](https://github.com/rocky/python-uncompyle6) - decompiler for the over 20 releases and 20 years of CPython.
